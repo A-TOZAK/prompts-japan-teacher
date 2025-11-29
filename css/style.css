@@ -1,0 +1,23 @@
+/* Custom Styles */
+body { font-family: 'Inter', 'Noto Sans JP', sans-serif; background-color: #f8fafc; }
+.header-gradient { background: linear-gradient(135deg, #4338ca, #1d4ed8); }
+.subject-btn { display: flex; align-items: center; gap: 0.75rem; padding: 0.6rem 0.75rem; border-radius: 0.5rem; transition: all 0.2s ease-in-out; color: #334155; }
+.subject-btn.active { background-color: #e0f2fe; color: #0c4a6e; font-weight: 600; }
+.subject-btn:hover { background-color: #f0f9ff; color: #0369a1; }
+.prompt-card { transition: transform 0.2s ease-out, box-shadow 0.2s ease-out; border: 1px solid #e5e7eb; }
+.prompt-card:hover { transform: translateY(-4px); box-shadow: 0 8px 25px -5px rgba(0,0,0,0.07), 0 4px 6px -4px rgba(0,0,0,0.07); }
+.copy-btn .fa-copy { display: inline-block; }
+.copy-btn .fa-check { display: none; }
+.copy-btn.copied { background-color: #16a34a; }
+.copy-btn.copied .fa-copy { display: none; }
+.copy-btn.copied .fa-check { display: inline-block; }
+.like-btn .fas.fa-heart { display: none; }
+.like-btn.liked .far.fa-heart { display: none; }
+.like-btn.liked .fas.fa-heart { display: inline-block; }
+.legend-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; margin-right: 6px; flex-shrink: 0; border: 1px solid rgba(0,0,0,0.05); }
+.modal { transition: opacity 0.25s ease; }
+.modal-content { transition: transform 0.25s ease; }
+.loader { border: 4px solid #f3f3f3; border-top: 4px solid #3b82f6; border-radius: 50%; width: 40px; height: 40px; animation: spin 1s linear infinite; }
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+.toast { position: fixed; top: 20px; right: 20px; background-color: #2d3748; color: white; padding: 12px 20px; border-radius: 8px; z-index: 1000; opacity: 0; transform: translateY(-20px); transition: opacity 0.3s, transform 0.3s; }
+.toast.show { opacity: 1; transform: translateY(0); }
